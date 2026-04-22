@@ -1,16 +1,28 @@
-## Hi there 👋
+# 👋 Hola, soy KryzeDev  
 
-<!--
-**Kryze-Dev/Kryze-Dev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p>
+  <img src="https://img.shields.io/badge/Focus-BDFD-blue?style=flat-square">
+  <img src="https://img.shields.io/badge/Learning-JavaScript-yellow?style=flat-square">
+  <img src="https://img.shields.io/badge/GameDev-Lua-purple?style=flat-square">
+</p>
 
-Here are some ideas to get you started:
+- 👀 Me interesa la programación, crear bots y sistemas con lógica real  
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---------------------------------------------------------------
+
+- 🌱 Actualmente estoy aprendiendo JavaScript y Python
+- ⚡ Desarrollo sistemas en **BDFD**  
+- 💀 Bots que no guardan datos = NPC  
+- 💞️ Me gustaría colaborar con gente que le guste programar y mejorar  
+
+---
+
+## 📊 Stats
+<p>
+  <img src="https://github-readme-stats.vercel.app/api?username=Kryze-Dev&show_icons=true&theme=tokyonight&hide_border=true">
+</p>
+
+---
+
+- 💬 Discord: **kryzedev**  
+- 📫 Servidor de Discord: https://discord.gg/jCzC5ZGfjN 
